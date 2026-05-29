@@ -1,0 +1,26 @@
+show_id,type,title,director,cast,country,date_added,release_year,rating,duration,listed_in,description
+s1,Movie,Dilwale Dulhania Le Jayenge,Aditya Chopra,"Shah Rukh Khan, Kajol",India,"January 1, 2021",1995.0,U,189 min,"Dramas, Romantic Movies",A young man and woman fall in love on a trip through Europe.
+s2,TV Show,Sacred Games,Vikramaditya Motwane,"Saif Ali Khan, Nawazuddin Siddiqui",India,"July 6, 2018",2018.0,TV-MA,2 Seasons,"Crime TV Shows, Thrillers",A police officer gets a warning call from a gangster.
+s3,Movie,RRR,S. S. Rajamouli,"N. T. Rama Rao Jr., Ram Charan",India,"May 20, 2022",2022.0,TV-14,182 min,"Action & Adventure, Dramas",Two Indian revolutionaries fight against British colonial rule.
+s4,Movie,Baahubali: The Beginning,S. S. Rajamouli,"Prabhas, Rana Daggubati",India,"July 6, 2016",2015.0,TV-14,159 min,"Action & Adventure, Dramas",A man discovers his royal heritage.
+s5,TV Show,Mirzapur,Gurmmeet Singh,"Pankaj Tripathi, Ali Fazal",India,"November 16, 2018",2018.0,TV-MA,2 Seasons,"Crime TV Shows, International TV Shows",A crime saga from Mirzapur.
+s6,Movie,The Irishman,Martin Scorsese,"Robert De Niro, Al Pacino",,"September 27, 2019",2019.0,R,209 min,Dramas,An aging hitman recalls his time with the mob.
+s7,TV Show,Money Heist,Alex Pina,"Alvaro Morte, Itziar Ituno",Spain,"February 1, 2018",2017.0,TV-MA,5 Seasons,"Crime TV Shows, International TV Shows",A criminal mastermind recruits robbers for a heist.
+s8,TV Show,Squid Game,Hwang Dong-hyuk,"Lee Jung-jae, Park Hae-soo",south korea,"September 17, 2021",2021.0,TV-MA,1 Season,"International TV Shows, Thrillers",Players compete in deadly children's games.
+s9,Movie,Pushpa: The Rise,Sukumar,"Allu Arjun, Fahadh Faasil",INDIA,"January 14, 2022",2021.0,TV-14,179 min,"Action & Adventure, International Movies",A laborer rises through a smuggling syndicate.
+s10,Movie,KGF Chapter 2,Prashanth Neel,"Yash, Sanjay Dutt",india,"June 3, 2022",2022.0,TV-MA,168 min,"Action & Adventure, International Movies",Rocky continues his quest for power.
+s11,TV Show,Panchayat,Deepak Kumar Mishra,"Jitendra Kumar, Raghubir Yadav",India,"April 3, 2020",2020.0,TV-PG,3 Seasons,"Comedies, International TV Shows",An engineer works as a government official in rural India.
+s12,TV Show,Delhi Crime,Richie Mehta,"Shefali Shah, Rasika Dugal",India,"March 22, 2019",2019.0,TV-MA,2 Seasons,"Crime TV Shows, Dramas",Delhi Police investigates a brutal crime.
+s13,Movie,Dangal,Nitesh Tiwari,"Aamir Khan, Fatima Sana Shaikh",India,"October 6, 2017",2016.0,TV-PG,161 min,"Dramas, Sports Movies",A wrestler trains his daughters to become champions.
+s14,Movie,3 Idiots,Rajkumar Hirani,"Aamir Khan, R. Madhavan",India,"October 1, 2020",2009.0,TV-PG,170 min,"Comedies, Dramas",Two friends search for their long-lost companion.
+s15,TV Show,Scam 1992,Hansal Mehta,"Pratik Gandhi, Shreya Dhanwanthary",India,"October 9, 2020",2020.0,TV-MA,1 Season,"Dramas, International TV Shows",The story of the Indian stock market scandal.
+s16,Movie,Bahubali 2,S. S. Rajamouli,"Prabhas, Anushka Shetty",India,"May 31, 2017",2017.0,TV-14,167 min,"Action & Adventure, Dramas",The conclusion of the Baahubali saga.
+s17,Movie,Gully Boy,Zoya Akhtar,"Ranveer Singh, Alia Bhatt",India,"February 14, 2020",2019.0,TV-14,154 min,"Dramas, Music & Musicals",A street rapper rises from the slums of Mumbai.
+s18,TV Show,Kota Factory,Pratish Mehta,"Jitendra Kumar, Mayur More",India,"September 24, 2021",2019.0,TV-PG,2 Seasons,"Comedies, Dramas",Students navigate coaching institute culture in Kota.
+s19,Movie,Drishyam 2,Jeethu Joseph,"Mohanlal, Meena",India,"February 19, 2022",2021.0,TV-14,152 min,"Dramas, Thrillers",A man who covered up a crime is confronted again.
+s20,TV Show,Bridgerton,Chris Van Dusen,"Phoebe Dynevor, Rege-Jean Page",united states,"December 25, 2020",2020.0,TV-MA,3 Seasons,"Dramas, Romantic TV Shows",Society romance in Regency-era England.
+s21,Movie,Dilwale Dulhania Le Jayenge,Aditya Chopra,"Shah Rukh Khan, Kajol",India,"January 1, 2021",1995.0,U,189 min,"Dramas, Romantic Movies",Duplicate row - same as s1.
+s22,TV Show,Mirzapur,Gurmmeet Singh,"Pankaj Tripathi, Ali Fazal",India,"November 16, 2018",2018.0,TV-MA,2 Seasons,"Crime TV Shows, International TV Shows",Duplicate row - same as s5.
+s23,Movie,,,Unknown Cast,INDIA,,,NR,Unknown,Drama,Missing data row.
+s24,Movie,Wednesday,Tim Burton,"Jenna Ortega, Gwendoline Christie",United States,"November 23, 2022",2022.0,TV-14,142 min,"Comedies, Supernatural",Wednesday Addams solves a murder mystery.
+s25,TV Show,Stranger Things,The Duffer Brothers,"Millie Bobby Brown, Finn Wolfhard",united states,"July 15, 2016",2016.0,TV-14,4 Seasons,"Sci-Fi, Drama",Kids discover supernatural forces in their town.

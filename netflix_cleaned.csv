@@ -1,0 +1,24 @@
+show_id,type,title,director,cast,country,date_added,release_year,rating,duration,listed_in,description
+s1,Movie,Dilwale Dulhania Le Jayenge,Aditya Chopra,"Shah Rukh Khan, Kajol",India,01-01-2021,1995,U,189 min,"Dramas, Romantic Movies",A young man and woman fall in love on a trip through Europe.
+s2,Tv Show,Sacred Games,Vikramaditya Motwane,"Saif Ali Khan, Nawazuddin Siddiqui",India,06-07-2018,2018,TV-MA,2 Seasons,"Crime TV Shows, Thrillers",A police officer gets a warning call from a gangster.
+s3,Movie,Rrr,S. S. Rajamouli,"N. T. Rama Rao Jr., Ram Charan",India,20-05-2022,2022,TV-14,182 min,"Action & Adventure, Dramas",Two Indian revolutionaries fight against British colonial rule.
+s4,Movie,Baahubali: The Beginning,S. S. Rajamouli,"Prabhas, Rana Daggubati",India,06-07-2016,2015,TV-14,159 min,"Action & Adventure, Dramas",A man discovers his royal heritage.
+s5,Tv Show,Mirzapur,Gurmmeet Singh,"Pankaj Tripathi, Ali Fazal",India,16-11-2018,2018,TV-MA,2 Seasons,"Crime TV Shows, International TV Shows",A crime saga from Mirzapur.
+s6,Movie,The Irishman,Martin Scorsese,"Robert De Niro, Al Pacino",Unknown,27-09-2019,2019,R,209 min,Dramas,An aging hitman recalls his time with the mob.
+s7,Tv Show,Money Heist,Alex Pina,"Alvaro Morte, Itziar Ituno",Spain,01-02-2018,2017,TV-MA,5 Seasons,"Crime TV Shows, International TV Shows",A criminal mastermind recruits robbers for a heist.
+s8,Tv Show,Squid Game,Hwang Dong-hyuk,"Lee Jung-jae, Park Hae-soo",South Korea,17-09-2021,2021,TV-MA,1 Season,"International TV Shows, Thrillers",Players compete in deadly children's games.
+s9,Movie,Pushpa: The Rise,Sukumar,"Allu Arjun, Fahadh Faasil",India,14-01-2022,2021,TV-14,179 min,"Action & Adventure, International Movies",A laborer rises through a smuggling syndicate.
+s10,Movie,Kgf Chapter 2,Prashanth Neel,"Yash, Sanjay Dutt",India,03-06-2022,2022,TV-MA,168 min,"Action & Adventure, International Movies",Rocky continues his quest for power.
+s11,Tv Show,Panchayat,Deepak Kumar Mishra,"Jitendra Kumar, Raghubir Yadav",India,03-04-2020,2020,TV-PG,3 Seasons,"Comedies, International TV Shows",An engineer works as a government official in rural India.
+s12,Tv Show,Delhi Crime,Richie Mehta,"Shefali Shah, Rasika Dugal",India,22-03-2019,2019,TV-MA,2 Seasons,"Crime TV Shows, Dramas",Delhi Police investigates a brutal crime.
+s13,Movie,Dangal,Nitesh Tiwari,"Aamir Khan, Fatima Sana Shaikh",India,06-10-2017,2016,TV-PG,161 min,"Dramas, Sports Movies",A wrestler trains his daughters to become champions.
+s14,Movie,3 Idiots,Rajkumar Hirani,"Aamir Khan, R. Madhavan",India,01-10-2020,2009,TV-PG,170 min,"Comedies, Dramas",Two friends search for their long-lost companion.
+s15,Tv Show,Scam 1992,Hansal Mehta,"Pratik Gandhi, Shreya Dhanwanthary",India,09-10-2020,2020,TV-MA,1 Season,"Dramas, International TV Shows",The story of the Indian stock market scandal.
+s16,Movie,Bahubali 2,S. S. Rajamouli,"Prabhas, Anushka Shetty",India,31-05-2017,2017,TV-14,167 min,"Action & Adventure, Dramas",The conclusion of the Baahubali saga.
+s17,Movie,Gully Boy,Zoya Akhtar,"Ranveer Singh, Alia Bhatt",India,14-02-2020,2019,TV-14,154 min,"Dramas, Music & Musicals",A street rapper rises from the slums of Mumbai.
+s18,Tv Show,Kota Factory,Pratish Mehta,"Jitendra Kumar, Mayur More",India,24-09-2021,2019,TV-PG,2 Seasons,"Comedies, Dramas",Students navigate coaching institute culture in Kota.
+s19,Movie,Drishyam 2,Jeethu Joseph,"Mohanlal, Meena",India,19-02-2022,2021,TV-14,152 min,"Dramas, Thrillers",A man who covered up a crime is confronted again.
+s20,Tv Show,Bridgerton,Chris Van Dusen,"Phoebe Dynevor, Rege-Jean Page",United States,25-12-2020,2020,TV-MA,3 Seasons,"Dramas, Romantic TV Shows",Society romance in Regency-era England.
+s23,Movie,Unknown,Unknown,Unknown Cast,India,Unknown,0,NR,Unknown,Drama,Missing data row.
+s24,Movie,Wednesday,Tim Burton,"Jenna Ortega, Gwendoline Christie",United States,23-11-2022,2022,TV-14,142 min,"Comedies, Supernatural",Wednesday Addams solves a murder mystery.
+s25,Tv Show,Stranger Things,The Duffer Brothers,"Millie Bobby Brown, Finn Wolfhard",United States,15-07-2016,2016,TV-14,4 Seasons,"Sci-Fi, Drama",Kids discover supernatural forces in their town.
